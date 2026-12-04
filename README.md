@@ -1,14 +1,14 @@
-### Hi I'm Burhan👋
+### Hi there, I'm Burhan 👋
 
-<!--
-**BurhanYslmn/BurhanYslmn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer focused on mobile applications, desktop software, and automation systems. I enjoy turning ideas into scalable, secure, and user-friendly products.
 
-- 🌱 I’m currently learning ...
-- 💬 Ask me about ...
+#### 🛠️ What I Build
+- 📱 **Mobile Apps:** Modern and responsive Android/iOS solutions
+- 🖥️ **Desktop Software:** Cross-platform and Windows desktop tools & applications
+- 🤖 **Discord Bots & Automation:** Advanced bot systems with custom commands, database management, and API integrations
 
--->
-### Connect with me:
-<a href="https://instagram.com/burhanyesilmen">
-    <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />        
-  </a>
-  
+#### 🤝 Collaboration & Contact
+Have a project idea or need custom software? I'm open to freelance work and collaborations. Let's get in touch:
+
+- 📧 **Email:** [burhanylsmn@hotmail.com]
+- 💬 **Discord:** [burhany]
